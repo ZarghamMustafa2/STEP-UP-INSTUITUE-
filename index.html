@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سٹیپ اپ انسٹیٹیوٹ - کمپیوٹر کورس</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="description"
+        content="سٹیپ اپ انسٹیٹیوٹ کے ساتھ اپنے ڈیجیٹل سفر کا آغاز کریں اور کمپیوٹر میں مہارت حاصل کریں۔">
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">سٹیپ اپ انسٹیٹیوٹ</div>
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle Menu">
+                <svg viewBox="0 0 24 24">
+                    <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z" />
+                </svg>
+            </button>
+            <nav id="sideNav">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">ہوم</a></li>
+                    <li><a href="hardware.html">ہارڈ ویئر</a></li>
+                    <li><a href="windows.html">ونڈوز</a></li>
+                    <li><a href="office.html">آفس</a></li>
+                    <li><a href="internet.html">انٹرنیٹ</a></li>
+                    <li><a href="admission.html">داخلہ فارم</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Banner with Particles -->
+        <div class="hero-banner">
+            <canvas id="particle-canvas"
+                style="z-index: -1; position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></canvas>
+            <img src="file:///C:/Users/Dell/.gemini/antigravity/brain/7eb698b7-ab54-4d9b-ace1-6996b3b115e6/home_futuristic_workspace_1772290538520.png"
+                alt="اسٹیپ اپ انسٹیٹیوٹ ڈیجیٹل بینر" class="tech-img-filter"
+                style="z-index: -1; position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;">
+            <div class="hero-overlay">
+                <div>
+                    <h1 class="hero-title" id="typewriter-text" style="color: #fff; font-size: 3.5rem;"></h1>
+                    <p class="hero-desc aos-element aos-delay-1">مستقبل کی ڈیجیٹل مہارتیں اردو زبان میں سیکھیں اور اپنے
+                        کیریئر کو ایک نئی
+                        پہچان دیں۔ ہمارے تفصیلی کورسز آپ کو زیرو سے ہیرو تک کا سفر طے کرائیں گے۔</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Course Grid Section -->
+        <section class="section section-alt" style="padding-top: 20px; padding-bottom: 20px; margin-top: 0;">
+            <div class="container"
+                style="background: rgba(15, 23, 42, 0.6); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 12px; padding: 30px; margin-bottom: 30px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);">
+                <h2
+                    style="text-align: center; color: #00FFFF; font-family: 'Noto Nastaliq Urdu', serif; font-weight: bold; font-size: 3rem; margin-bottom: 30px; border-bottom: 3px solid var(--accent-color); padding-bottom: 10px; display: inline-block; text-shadow: 0 0 15px rgba(0, 255, 255, 0.8), 2px 2px 5px rgba(0,0,0,0.9);">
+                    ہمارے بنیادی کورسز</h2>
+
+                <div class="course-grid">
+                    <!-- Hardware Course -->
+                    <div class="course-card">
+                        <img src="file:///C:/Users/Dell/.gemini/antigravity/brain/7eb698b7-ab54-4d9b-ace1-6996b3b115e6/hw_motherboard_diagram_1772292514193.png"
+                            alt="Hardware Course">
+                        <div class="course-content">
+                            <h3>ہارڈ ویئر کی معلومات</h3>
+                            <p>مدر بورڈ، ریم، پروسیسر، اور پرنٹر انسٹالیشن کی مکمل اور عملی ٹریننگ۔</p>
+                            <a href="hardware.html" class="course-link">تفصیلات دیکھیں →</a>
+                        </div>
+                    </div>
+
+                    <!-- Windows Course -->
+                    <div class="course-card">
+                        <img src="file:///C:/Users/Dell/.gemini/antigravity/brain/7eb698b7-ab54-4d9b-ace1-6996b3b115e6/win_desktop_wallpaper_1772291690954.png"
+                            alt="Windows Course">
+                        <div class="course-content">
+                            <h3>ونڈوز آپریٹنگ سسٹم</h3>
+                            <p>ڈیسک ٹاپ مینجمنٹ، فولڈرز کی ترتیب، اور ٹاسک مینیجر کا پیشہ ورانہ استعمال۔</p>
+                            <a href="windows.html" class="course-link">تفصیلات دیکھیں →</a>
+                        </div>
+                    </div>
+
+                    <!-- MS Office Course -->
+                    <div class="course-card">
+                        <img src="file:///C:/Users/Dell/.gemini/antigravity/brain/7eb698b7-ab54-4d9b-ace1-6996b3b115e6/office_excel_charts_1772290753361.png"
+                            alt="MS Office Course">
+                        <div class="course-content">
+                            <h3>مائیکروسافٹ آفس</h3>
+                            <p>ایڈوانسڈ ایکسل فارمولاز اور ورڈ ڈاکومنٹ ڈیزائننگ کی ماسٹر کلاس۔</p>
+                            <a href="office.html" class="course-link">تفصیلات دیکھیں →</a>
+                        </div>
+                    </div>
+
+                    <!-- Internet Course -->
+                    <div class="course-card">
+                        <img src="file:///C:/Users/Dell/.gemini/antigravity/brain/7eb698b7-ab54-4d9b-ace1-6996b3b115e6/internet_cyber_security_1772290967885.png"
+                            alt="Internet Course">
+                        <div class="course-content">
+                            <h3>انٹرنیٹ اور سیکیورٹی</h3>
+                            <p>محفوظ براؤزنگ، ای میل مینجمنٹ، اور سائبر سیکیورٹی کے بنیادی اصول۔</p>
+                            <a href="internet.html" class="course-link">تفصیلات دیکھیں →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Home Page Core Content -->
+        <section class="section" style="padding-top: 20px; padding-bottom: 20px;">
+            <div class="container">
+                <h1 class="aos-element" style="margin-bottom: 15px;">ڈیجیٹل انقلاب کا آغاز</h1>
+
+                <div class="aos-element aos-delay-1"
+                    style="background: rgba(15, 23, 42, 0.8); backdrop-filter: blur(15px); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 12px; padding: 25px; margin-bottom: 30px;">
+                    <p
+                        style="font-size: 1.4rem; font-family: 'Noto Nastaliq Urdu', serif; margin: 0; text-align: center; color: #FFFFFF; line-height: 2.2; text-shadow: 0 0 5px rgba(255,255,255,0.3);">
+                        کمپیوٹر محض ایک مشین نہیں بلکہ 2026 میں یہ آپ کی کامیابی کی کنجی ہے۔ فری لانسنگ سے لے کر دفتری
+                        امور اور پوری دنیا سے جڑنے تک، ڈیجیٹل خواندگی اب کوئی شوق نہیں بلکہ ایک بنیادی ضرورت بن چکی ہے۔
+                    </p>
+                </div>
+
+                <img src="file:///C:/Users/Dell/.gemini/antigravity/brain/7eb698b7-ab54-4d9b-ace1-6996b3b115e6/home_laptop_desk_1772291516716.png"
+                    alt="کمپیوٹر اور ڈیجیٹل دنیا" class="rendered-image tech-img-filter aos-element aos-delay-2">
+
+                <div class="course-grid">
+                    <!-- Module 1 -->
+                    <div class="course-card aos-element">
+                        <img src="file:///C:/Users/Dell/.gemini/antigravity/brain/7eb698b7-ab54-4d9b-ace1-6996b3b115e6/hw_cpu_installation_1772290706299.png"
+                            alt="ہارڈ ویئر کی معلومات" class="tech-img-filter">
+                        <div class="course-content">
+                            <h3>ہارڈ ویئر کی دنیا</h3>
+                            <p>کمپیوٹر کے اندرونی حصے کیسے کام کرتے ہیں؟ پروسیسر سے لے کر پرنٹر تک، ہر چیز کی تفصیلی
+                                معلومات حاصل کریں۔</p>
+                            <a href="hardware.html" class="course-link">مزید پڑھیں</a>
+                        </div>
+                    </div>
+
+                    <!-- Module 2 -->
+                    <div class="course-card aos-element aos-delay-1">
+                        <img src="file:///C:/Users/Dell/.gemini/antigravity/brain/7eb698b7-ab54-4d9b-ace1-6996b3b115e6/win_desktop_wallpaper_1772291690954.png"
+                            alt="ونڈوز ٹپس" class="tech-img-filter">
+                        <div class="course-content">
+                            <h3>ونڈوز کا استعمال</h3>
+                            <p>ونڈوز 11 میں فولڈرز، سیٹنگز، کنٹرول پینل، اور ٹاسک مینیجر کے خفیہ راز جنھیں جاننا ہر صارف
+                                کے لیے لازمی ہے۔</p>
+                            <a href="windows.html" class="course-link">مزید پڑھیں</a>
+                        </div>
+                    </div>
+
+                    <!-- Module 3 -->
+                    <div class="course-card aos-element aos-delay-2">
+                        <img src="file:///C:/Users/Dell/.gemini/antigravity/brain/7eb698b7-ab54-4d9b-ace1-6996b3b115e6/office_word_excel_split_1772292550088.png"
+                            alt="ایم ایس آفس ٹیٹوریل" class="tech-img-filter">
+                        <div class="course-content">
+                            <h3>ایم ایس آفس (ماسٹر کلاس)</h3>
+                            <p>ورڈ (Word) میں پروفیشنل دستاویزات، اور ایکسل (Excel) میں ایڈوانسڈ فارمولاز (VLOOKUP, IF)
+                                اور 30 سے زائد شارٹ کٹس سیکھیں۔</p>
+                            <a href="office.html" class="course-link">مزید پڑھیں</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us & Contact Section -->
+        <section class="section section-alt"
+            style="padding-top: 20px; padding-bottom: 40px; position: relative; z-index: 10; opacity: 1;">
+            <div class="container">
+                <h2 style="text-align: center; color: #FFFFFF; font-size: 2.8rem; border: none; margin-bottom: 20px; text-shadow: 0 0 10px rgba(0, 242, 254, 0.4);"
+                    class="aos-element">ہمارے بارے میں (About Us)</h2>
+                <div class="aos-element aos-delay-1"
+                    style="background: rgba(15, 23, 42, 0.8); backdrop-filter: blur(15px); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 12px; padding: 25px; max-width: 900px; margin: 0 auto 30px auto; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);">
+                    <p
+                        style="font-size: 1.4rem; font-family: 'Noto Nastaliq Urdu', serif; text-align: center; margin: 0; line-height: 2.2; color: #FFFFFF; text-shadow: 0 0 5px rgba(255, 255, 255, 0.3);">
+                        سٹیپ اپ انسٹیٹیوٹ ایک جدید تعلیمی ادارہ ہے جو اردو زبان میں اعلیٰ معیار کی کمپیوٹر تعلیم فراہم
+                        کر رہا ہے۔ یہ مکمل ویب سائٹ اور کورس درج ذیل ماہرین کی زیرِ نگرانی تیار کیا گیا ہے:</p>
+                </div>
+
+                <div class="team-container" style="justify-content: center; gap: 40px; display: flex; flex-wrap: wrap;">
+                    <div class="team-card aos-element aos-delay-1"
+                        style="width: 350px; padding: 40px; border-top: 6px solid #4299e1; text-align: center;">
+                        <h3
+                            style="font-size: 2.4rem; margin-bottom: 15px; color: #FFFFFF; font-family: 'Noto Nastaliq Urdu', serif; font-weight: bold; text-shadow: 0 0 5px rgba(255, 255, 255, 0.4);">
+                            محمد ثاقب</h3>
+                        <p
+                            style="font-size: 1.4rem; color: #FFFFFF; margin-bottom: 15px; line-height: 1.8; text-shadow: 0 0 3px rgba(255, 255, 255, 0.3);">
+                            بانی و چیف انسٹرکٹر (رابطہ: 0326855861)</p>
+                    </div>
+                    <div class="team-card aos-element aos-delay-2"
+                        style="width: 350px; padding: 40px; border-top: 6px solid #f6ad55; text-align: center;">
+                        <h3
+                            style="font-size: 2.4rem; margin-bottom: 15px; color: #FFFFFF; font-family: 'Noto Nastaliq Urdu', serif; font-weight: bold; text-shadow: 0 0 5px rgba(255, 255, 255, 0.4);">
+                            زرغام مصطفی</h3>
+                        <p
+                            style="font-size: 1.4rem; color: #FFFFFF; margin-bottom: 15px; line-height: 1.8; text-shadow: 0 0 3px rgba(255, 255, 255, 0.3);">
+                            ٹیکنیکل لیڈ و ویب ڈویلپر (رابطہ: 03009341919)</p>
+                    </div>
+                </div>
+
+                <!-- Contact & Social Section -->
+                <div class="aos-element" style="text-align: center; margin-top: 50px;">
+                    <h2
+                        style="color: #00FFFF; font-size: 3.2rem; font-family: 'Noto Nastaliq Urdu', serif; font-weight: bold; text-shadow: 0 0 15px rgba(0, 255, 255, 0.8), 2px 2px 5px rgba(0,0,0,0.9); margin-bottom: 20px;">
+                        رابطہ کریں</h2>
+                    <p
+                        style="color: #FFFFFF; font-size: 1.8rem; font-weight: bold; margin-bottom: 10px; display: inline-block; direction: ltr; margin-right: 20px;">
+                        محمد ثاقب: 0326855861</p>
+                    <p
+                        style="color: #FFFFFF; font-size: 1.8rem; font-weight: bold; margin-bottom: 30px; display: inline-block; direction: ltr;">
+                        زرغام مصطفی: 03009341919</p>
+                    <br>
+                    <a href="https://wa.me/92326855861?text=اسلام%20علیکم%20مجھے%20سٹیپ%20اپ%20انسٹیٹیوٹ%20کے%20کورسز%20کے%20بارے%20میں%20معلومات%20چاہیے"
+                        target="_blank" rel="noopener noreferrer"
+                        style="display: inline-flex; align-items: center; justify-content: center; background-color: #25d366; color: white; padding: 15px 30px; font-size: 1.6rem; font-weight: bold; border-radius: 50px; text-decoration: none; box-shadow: 0 8px 15px rgba(37, 211, 102, 0.4); transition: transform 0.3s ease;">
+                        <svg viewBox="0 0 32 32" style="width: 28px; height: 28px; fill: white; margin-left: 10px;">
+                            <path
+                                d="M16.033 2.057A13.9 13.9 0 002.096 15.968c0 2.457.643 4.846 1.862 6.953L2 30l7.243-1.9c2.051 1.114 4.364 1.701 6.786 1.701h.005A13.9 13.9 0 0029.97 15.972 13.9 13.9 0 0016.033 2.057zm0 23.361h-.005a11.536 11.536 0 01-5.882-1.604l-.422-.25-4.373 1.147 1.166-4.263-.274-.436A11.528 11.528 0 014.444 15.97c0-6.38 5.195-11.564 11.594-11.564 3.095 0 6.002 1.206 8.188 3.395A11.517 11.517 0 0127.62 15.97c-.002 6.377-5.196 11.562-11.587 11.564zm6.357-8.673c-.348-.174-2.061-1.018-2.381-1.134-.316-.113-.549-.174-.781.174-.23.347-.899 1.134-1.101 1.366-.201.23-.404.258-.752.084-.348-.174-1.472-.543-2.802-1.728-1.036-.922-1.735-2.062-1.936-2.41-.201-.347-.021-.535.153-.709.157-.157.348-.406.523-.609.172-.202.23-.348.348-.58.114-.23.056-.435-.03-.609-.086-.174-.781-1.884-1.07-2.58-.282-.678-.567-.586-.781-.597-.2-.01-.433-.012-.665-.012-.23 0-.607.087-.925.435-.318.348-1.218 1.189-1.218 2.899 0 1.711 1.246 3.363 1.42 3.595.174.232 2.451 3.743 5.927 5.244.829.358 1.476.572 1.983.732.83.264 1.587.227 2.185.137.67-.101 2.061-.841 2.35-1.652.29-.812.29-1.508.204-1.652-.086-.145-.318-.232-.666-.406z" />
+                        </svg>
+                        واٹس ایپ پر رابطہ کریں
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-contact">
+            <span>رابطہ: محمد ثاقب (0326-855861)</span> |
+            <span>ٹیکنیکل: زرغام مصطفی (0300-9341919)</span>
+        </div>
+        <p>© 2026 سٹیپ اپ انسٹیٹیوٹ - جملہ حقوق محفوظ ہیں۔ | تیار کردہ: محمد ثاقب اور زرغام مصطفی</p>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/92326855861?text=اسلام%20علیکم%20مجھے%20سٹیپ%20اپ%20انسٹیٹیوٹ%20کے%20کورسز%20کے%20بارے%20میں%20معلومات%20چاہیے"
+        class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="رابطہ واٹس ایپ">
+        <svg viewBox="0 0 32 32">
+            <path
+                d="M16.033 2.057A13.9 13.9 0 002.096 15.968c0 2.457.643 4.846 1.862 6.953L2 30l7.243-1.9c2.051 1.114 4.364 1.701 6.786 1.701h.005A13.9 13.9 0 0029.97 15.972 13.9 13.9 0 0016.033 2.057zm0 23.361h-.005a11.536 11.536 0 01-5.882-1.604l-.422-.25-4.373 1.147 1.166-4.263-.274-.436A11.528 11.528 0 014.444 15.97c0-6.38 5.195-11.564 11.594-11.564 3.095 0 6.002 1.206 8.188 3.395A11.517 11.517 0 0127.62 15.97c-.002 6.377-5.196 11.562-11.587 11.564zm6.357-8.673c-.348-.174-2.061-1.018-2.381-1.134-.316-.113-.549-.174-.781.174-.23.347-.899 1.134-1.101 1.366-.201.23-.404.258-.752.084-.348-.174-1.472-.543-2.802-1.728-1.036-.922-1.735-2.062-1.936-2.41-.201-.347-.021-.535.153-.709.157-.157.348-.406.523-.609.172-.202.23-.348.348-.58.114-.23.056-.435-.03-.609-.086-.174-.781-1.884-1.07-2.58-.282-.678-.567-.586-.781-.597-.2-.01-.433-.012-.665-.012-.23 0-.607.087-.925.435-.318.348-1.218 1.189-1.218 2.899 0 1.711 1.246 3.363 1.42 3.595.174.232 2.451 3.743 5.927 5.244.829.358 1.476.572 1.983.732.83.264 1.587.227 2.185.137.67-.101 2.061-.841 2.35-1.652.29-.812.29-1.508.204-1.652-.086-.145-.318-.232-.666-.406z" />
+        </svg>
+    </a>
+
+    <!-- High-End Interactive Scripts: AOS, Typewriter, Particles -->
+    <script>
+        // 1. Hamburger Menu Script
+        const menuBtn = document.getElementById('menuBtn');
+        const sideNav = document.getElementById('sideNav');
+
+        menuBtn.addEventListener('click', () => {
+            sideNav.classList.toggle('nav-open');
+        });
+
+        document.addEventListener('click', (event) => {
+            if (!sideNav.contains(event.target) && !menuBtn.contains(event.target) && sideNav.classList.contains('nav-open')) {
+                sideNav.classList.remove('nav-open');
+            }
+        });
+
+        // 2. Typewriter Effect Logic
+        const textToType = "سٹیپ اپ انسٹیٹیوٹ کے ساتھ اپنے ڈیجیٹل سفر کا آغاز کریں";
+        const typewriterEl = document.getElementById('typewriter-text');
+        let index = 0;
+
+        function typeWriter() {
+            if (index < textToType.length) {
+                // Add cursor while typing
+                typewriterEl.innerHTML = textToType.substring(0, index + 1) + "<span class='typed-cursor'>|</span>";
+                index++;
+                setTimeout(typeWriter, 70); // typing speed
+            } else {
+                // Keep blinking cursor at end
+                typewriterEl.innerHTML = textToType + "<span class='typed-cursor'>|</span>";
+            }
+        }
+
+        // Start typing effect immediately
+        if (typewriterEl) {
+            typeWriter();
+        }
+
+        // 3. Simple Particle Network (Moving Mesh)
+        const canvas = document.getElementById('particle-canvas');
+        if (canvas) {
+            const ctx = canvas.getContext('2d');
+            canvas.width = window.innerWidth;
+            canvas.height = canvas.parentElement.clientHeight;
+
+            let particlesArray = [];
+            const numberOfParticles = (canvas.width * canvas.height) / 9000;
+
+            class Particle {
+                constructor() {
+                    this.x = Math.random() * canvas.width;
+                    this.y = Math.random() * canvas.height;
+                    this.size = Math.random() * 2 + 1;
+                    this.speedX = (Math.random() * 0.4) - 0.2;
+                    this.speedY = (Math.random() * 0.4) - 0.2;
+                }
+                update() {
+                    this.x += this.speedX;
+                    this.y += this.speedY;
+
+                    if (this.x > canvas.width || this.x < 0) this.speedX = -this.speedX;
+                    if (this.y > canvas.height || this.y < 0) this.speedY = -this.speedY;
+                }
+                draw() {
+                    ctx.fillStyle = 'rgba(0, 242, 254, 0.4)';
+                    ctx.beginPath();
+                    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+            }
+
+            function initParticles() {
+                particlesArray = [];
+                for (let i = 0; i < numberOfParticles; i++) {
+                    particlesArray.push(new Particle());
+                }
+            }
+
+            function connectParticles() {
+                for (let a = 0; a < particlesArray.length; a++) {
+                    for (let b = a; b < particlesArray.length; b++) {
+                        let distance = ((particlesArray[a].x - particlesArray[b].x) * (particlesArray[a].x - particlesArray[b].x)) +
+                            ((particlesArray[a].y - particlesArray[b].y) * (particlesArray[a].y - particlesArray[b].y));
+                        if (distance < (canvas.width / 7) * (canvas.height / 7)) {
+                            let opacityValue = 1 - (distance / 15000);
+                            ctx.strokeStyle = `rgba(0, 242, 254, ${opacityValue})`;
+                            ctx.lineWidth = 1;
+                            ctx.beginPath();
+                            ctx.moveTo(particlesArray[a].x, particlesArray[a].y);
+                            ctx.lineTo(particlesArray[b].x, particlesArray[b].y);
+                            ctx.stroke();
+                        }
+                    }
+                }
+            }
+
+            function animateParticles() {
+                requestAnimationFrame(animateParticles);
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                for (let i = 0; i < particlesArray.length; i++) {
+                    particlesArray[i].update();
+                    particlesArray[i].draw();
+                }
+                connectParticles();
+            }
+
+            window.addEventListener('resize', () => {
+                canvas.width = window.innerWidth;
+                canvas.height = canvas.parentElement.clientHeight;
+                initParticles();
+            });
+
+            initParticles();
+            animateParticles();
+        }
+
+        // 4. Scroll Intersect Observer (AOS Simulator)
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('aos-animate');
+                    observer.unobserve(entry.target); // Animate only once
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.aos-element').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+
+</html>

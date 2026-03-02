@@ -1,0 +1,11 @@
+Heading: ایم ایس ورڈ اور ایکسل کی مہارت
+
+Content:
+ایم ایس ورڈ (MS Word) ایک شاندار اور طاقتور سافٹ ویئر ہے جو ہر قسم کی دستاویزات (Documents) بنانے کے لیے استعمال ہوتا ہے۔ آپ اس میں درخواستیں، خطوط، نوٹس، اور دفتری رپورٹیں لکھ سکتے ہیں۔ اس سافٹ ویئر میں لکھے گئے متن کی فارمیٹنگ بہت آسان ہوتی ہے، یعنی آپ تحریر کا رنگ، سائز، اور انداز (Font) اپنی مرضی کے مطابق تبدیل اور خوبصورت بنا سکتے ہیں۔
+
+[GENERATE_IMAGE: A realistic over-the-shoulder shot of a person using a laptop to type a formal document, soft daylight, professional office environment, screen interface blurred entirely with abstract lines replacing text, no visible words.]
+
+Content:
+ایم ایس ایکسل (MS Excel) حساب کتاب اور ڈیٹا کو سنبھالنے کے لیے بہترین پروگرام ہے۔ اس میں روزمرہ کے حسابات، تنخواہوں، بجٹ اور سکول کے نتائج وغیرہ کو ٹیبلز (Tables) یعنی قطاروں اور کالمز کی شکل میں محفوظ کیا جاتا ہے۔ اس کی سب سے بڑی خوبی یہ ہے کہ آپ فارمولے لگا کر گھنٹوں کا کام سیکنڈوں میں کر سکتے ہیں، اور خوبصورت چارٹس کے ذریعے مشکل ڈیٹا کو آسانی سے سمجھا جا سکتا ہے۔
+
+[GENERATE_IMAGE: A clear, bright digital visual showing an abstract spreadsheet interface with simple colorful bar charts and neat data grid tables on a modern screen, minimalist flat design, purely graphical with no readable numbers or text.]
